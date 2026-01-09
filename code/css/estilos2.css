@@ -1,0 +1,420 @@
+.web {
+  background: linear-gradient(
+    to right,
+    rgb(190, 18, 139) 45%,
+    rgb(168, 18, 156) 60%,
+    rgb(125, 7, 148)
+  );
+  width: auto;
+  height: 1250px;
+  padding: 30px;
+}
+
+header {
+  width: auto;
+  height: 300px;
+  display: grid;
+  grid-template-areas:
+    "a b"
+    "a c";
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 15px;
+}
+
+.imagen {
+  grid-area: a;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+div.d1 {
+  grid-area: b;
+  width: 100%;
+  height: 100%;
+  background-color: yellow;
+  font-weight: 300;
+  text-align: center;
+  align-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+.precioT {
+  grid-area: b;
+  font-size: 40px;
+  font-weight: 400;
+  top: 200px;
+  right: 100px;
+}
+
+.tacos {
+  grid-area: b;
+  position: relative;
+  font-size: 12px;
+  font-weight: 600;
+  bottom: 40px;
+  margin: 0;
+}
+
+div.d2 {
+  grid-area: c;
+  width: 100%;
+  height: 100%;
+  background-color: yellow;
+  font-weight: 300;
+  text-align: center;
+  align-content: center;
+}
+
+.precioK {
+  grid-area: c;
+  font-size: 40px;
+  font-weight: 400;
+  top: 200px;
+  right: 100px;
+}
+
+.kombu {
+  grid-area: c;
+  position: relative;
+  font-size: 12px;
+  font-weight: 600;
+  bottom: 40px;
+  margin: 0;
+}
+
+.p1 {
+  grid-area: a;
+  position: absolute;
+  top: 330px;
+  left: 90px;
+  background-color: yellow;
+  padding: 5px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+}
+
+.p2 {
+  grid-area: a;
+  position: absolute;
+  top: 400px;
+  left: 90px;
+  background-color: yellow;
+  padding: 5px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.s1 {
+  display: grid;
+  grid-template-areas: "d e f g h";
+  grid-template-columns: 5, 1fr;
+  grid-template-rows: 1, 1fr;
+  width: auto;
+  height: 30px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  gap: 10px;
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.s1 .t {
+  background-color: yellow;
+  grid-area: d;
+  align-content: center;
+}
+
+.s1 .b {
+  background-color: yellow;
+  grid-area: e;
+  align-content: center;
+}
+
+.s1 .w {
+  background-color: yellow;
+  grid-area: f;
+  align-content: center;
+}
+
+.s1 .d {
+  background-color: yellow;
+  grid-area: g;
+  align-content: center;
+}
+
+.s1 .r {
+  background-color: yellow;
+  grid-area: h;
+  align-content: center;
+}
+
+.atributos {
+  display: grid;
+  grid-template-areas: "i j k l";
+  grid-template-columns: 4, 1fr;
+  grid-template-rows: 1, 1fr;
+  width: auto;
+  height: 200px;
+  margin-bottom: 20px;
+  gap: 10px;
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tk {
+  grid-area: i;
+  background-color: white;
+  height: auto;
+  width: auto;
+  padding: 5px;
+}
+.logo_taco {
+  width: 50px;
+  height: 50px;
+  position: relative;
+  top: 20px;
+}
+
+.cer {
+  grid-area: j;
+  background-color: white;
+  height: auto;
+  width: auto;
+  padding: 5px;
+}
+
+.logo_beer {
+  width: 50px;
+  height: 50px;
+  position: relative;
+  top: 20px;
+}
+
+.vin {
+  grid-area: k;
+  background-color: white;
+  height: auto;
+  width: auto;
+  padding: 5px;
+}
+.logo_vin {
+  width: 50px;
+  height: 50px;
+  position: relative;
+  top: 20px;
+}
+
+.mus {
+  grid-area: l;
+  background-color: white;
+  height: auto;
+  width: auto;
+  padding: 5px;
+}
+.logo_mus {
+  width: 50px;
+  height: 50px;
+  position: relative;
+  top: 20px;
+}
+
+.description {
+  font-size: 12px;
+}
+
+.ft {
+  width: auto;
+  height: 300px;
+  background-color: white;
+  display: grid;
+  grid-template-areas: "m n o";
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+}
+
+.it {
+  width: 300px;
+  height: 200px;
+  grid-area: m;
+  align-self: center;
+  justify-self: center;
+  padding-left: 25px;
+}
+
+.pt1 {
+  grid-area: n;
+  margin: 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  position: relative;
+  top: 110px;
+}
+.pt2 {
+  grid-area: n;
+  margin: 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: smaller;
+  font-weight: 600;
+  position: relative;
+  top: 145px;
+}
+.pt3 {
+  grid-area: n;
+  margin: 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: smaller;
+  font-weight: 600;
+  position: relative;
+  top: 170px;
+}
+
+.at {
+  grid-area: n;
+  position: relative;
+  top: 200px;
+  background-color: rgb(217, 167, 16);
+  width: 100px;
+  height: 30px;
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  text-align: center;
+  align-content: center;
+  color: black;
+}
+
+.insta {
+  display: grid;
+  grid-template-areas: "p q r";
+  grid-template-columns: 3fr 1fr 3fr;
+  grid-template-rows: 1fr;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.i1 {
+  grid-area: p;
+  background: linear-gradient(to left, yellow 5%, rgb(190, 18, 139) 100%);
+  height: 10px;
+  align-self: center;
+}
+
+.i2 {
+  grid-area: q;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 700;
+  align-self: center;
+  justify-self: center;
+}
+
+.i3 {
+  grid-area: r;
+  background: linear-gradient(to right, yellow 5%, rgb(125, 7, 148));
+  height: 10px;
+  align-self: center;
+}
+.footer {
+  display: grid;
+  grid-template-areas:
+    "s t u v w"
+    "aa ab ac ad ae";
+  margin-top: 10px;
+  margin-bottom: 10px;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  width: auto;
+  height: 300px;
+  gap: 15px;
+}
+
+.f1 {
+  grid-area: s;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+  object-fit: cover;
+}
+
+.f2 {
+  grid-area: t;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+  object-fit: cover;
+}
+
+.f3 {
+  grid-area: u;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}
+
+.f4 {
+  grid-area: v;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}
+
+.f5 {
+  grid-area: w;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}
+
+.f6 {
+  grid-area: aa;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}
+
+.f7 {
+  grid-area: ab;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}
+
+.f8 {
+  grid-area: ac;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}
+
+.f9 {
+  grid-area: ad;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}
+
+.f10 {
+  grid-area: ae;
+  width: 100%;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+}

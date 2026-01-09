@@ -1,0 +1,253 @@
+section.e1 {
+  width: 900px;
+  height: 350px;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  grid-template-areas:
+    "a b c d e f g g h i "
+    "j j j j j j k l h n"
+    "o o o o o o p q q r"
+    "s t u w x x x x x x"
+    "y z z aa x x x x x x"
+    "ab ac ad ae af af af af af af"
+    "ag ac ah ah ai aj ak al am an";
+  background: linear-gradient(
+    to right,
+    rgb(190, 18, 139) 45%,
+    rgb(168, 18, 156) 60%,
+    rgb(125, 7, 148)
+  );
+  gap: 10px;
+  padding: 15px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.d1 {
+  grid-area: a;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d2 {
+  grid-area: b;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d3 {
+  grid-area: c;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d4 {
+  grid-area: d;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d5 {
+  grid-area: e;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d6 {
+  grid-area: j;
+  background-color: rgb(22, 110, 210);
+  align-content: center;
+}
+
+.d7 {
+  grid-area: f;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d8 {
+  grid-area: g;
+  background-color: rgb(211, 62, 16);
+  align-content: center;
+}
+
+.d9 {
+  grid-area: h;
+  background-color: rgb(13, 175, 121);
+  align-content: center;
+}
+
+.d10 {
+  grid-area: i;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d11 {
+  grid-area: k;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d12 {
+  grid-area: o;
+  background-color: rgb(22, 110, 210);
+  align-content: center;
+}
+
+.d13 {
+  grid-area: l;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d14 {
+  grid-area: n;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+.d15 {
+  grid-area: p;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d16 {
+  grid-area: q;
+  background-color: rgb(211, 62, 16);
+  align-content: center;
+}
+
+.d17 {
+  grid-area: r;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d18 {
+  grid-area: x;
+  background-color: rgb(134, 240, 12);
+  align-content: center;
+}
+
+.d19 {
+  grid-area: s;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d20 {
+  grid-area: t;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d21 {
+  grid-area: u;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d22 {
+  grid-area: w;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d23 {
+  grid-area: y;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d24 {
+  grid-area: z;
+  background-color: rgb(211, 62, 16);
+  align-content: center;
+}
+
+.d25 {
+  grid-area: aa;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d26 {
+  grid-area: ab;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d27 {
+  grid-area: ac;
+  background-color: rgb(13, 175, 121);
+  align-content: center;
+}
+
+.d28 {
+  grid-area: ad;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d29 {
+  grid-area: ae;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d30 {
+  grid-area: af;
+  background-color: rgb(22, 110, 210);
+  align-content: center;
+}
+
+.d31 {
+  grid-area: ag;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d32 {
+  grid-area: ah;
+  background-color: rgb(211, 62, 16);
+  align-content: center;
+}
+
+.d33 {
+  grid-area: ai;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d34 {
+  grid-area: aj;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d35 {
+  grid-area: ak;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d37 {
+  grid-area: al;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d38 {
+  grid-area: am;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
+
+.d39 {
+  grid-area: an;
+  background-color: rgb(229, 203, 12);
+  align-content: center;
+}
